@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
-    <title>Айбек & Айгерим | Ар-деко премиум</title>
+    <title>Айбек & Айгерим | Свадьба</title>
     <!-- ⭐ ПРЕМИАЛЬНЫЕ ШРИФТЫ -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -976,14 +976,14 @@
     <!-- ГЕРОЙ -->
     <section class="hero">
         <div class="hero-content">
-            <div class="hero-pre">ART DECO WEDDING</div>
-            <h1 class="hero-names">
+            <div class="hero-pre" id="heroPre">ART DECO WEDDING</div>
+            <h1 class="hero-names" id="heroNames">
                 <span>АЙБЕК</span>
                 <span class="hero-and">&</span>
                 <span>АЙГЕРИМ</span>
             </h1>
-            <div class="hero-date">26 июня 2026</div>
-            
+            <div class="hero-date" id="heroDate">27 июня 2027</div>
+
             <div class="timer-section">
                 <div class="timer-grid">
                     <div class="timer-item"><div class="timer-number" id="days">00</div><div class="timer-label">ДНЕЙ</div></div>
@@ -992,113 +992,52 @@
                     <div class="timer-item"><div class="timer-number" id="seconds">00</div><div class="timer-label">СЕКУНД</div></div>
                 </div>
             </div>
-            
-            <div class="location-badge">
-                <i class="fas fa-map-marker-alt"></i> ОТЕЛЬ «РОЯЛЬ» • 18:00
+
+            <div class="location-badge" id="heroLocation">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>ОТЕЛЬ «РОЯЛЬ» • 18:00</span>
             </div>
         </div>
     </section>
-    
+
     <!-- ГАЛЕРЕЯ -->
-    <section class="section">
+    <section class="section" id="gallerySection">
         <div class="container">
-            <h2 class="section-title">Наши моменты</h2>
-            <div class="section-subtitle">GALLERY</div>
+            <h2 class="section-title" id="galleryTitle">Наши моменты</h2>
+            <div class="section-subtitle" id="gallerySubtitle">GALLERY</div>
             <div class="section-divider"></div>
-            <div class="gallery-grid">
-                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=500');"></div>
-                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=500');"></div>
-                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=500');"></div>
-                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1522673607200-164d1b3ce470?w=500');"></div>
-            </div>
+            <div class="gallery-grid" id="galleryGrid"></div>
         </div>
     </section>
-    
+
     <!-- ПРОГРАММА ДНЯ — СЛЕВА/СПРАВА -->
-    <section class="timeline-section section">
+    <section class="timeline-section section" id="timelineSection">
         <div class="container">
-            <h2 class="section-title">Программа дня</h2>
-            <div class="section-subtitle">SCHEDULE</div>
+            <h2 class="section-title" id="timelineTitle">Программа дня</h2>
+            <div class="section-subtitle" id="timelineSubtitle">SCHEDULE</div>
             <div class="section-divider"></div>
-            
-            <div class="timeline-grid">
-                <div class="timeline-row">
-                    <div class="timeline-image" style="background-image: url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=200');"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-time">18:00</div>
-                        <h3 class="timeline-title">Сбор гостей</h3>
-                        <div class="timeline-desc">Приветственный фуршет, шампанское</div>
-                    </div>
-                </div>
-                <div class="timeline-row reverse">
-                    <div class="timeline-image" style="background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=200');"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-time">18:30</div>
-                        <h3 class="timeline-title">Фотосессия</h3>
-                        <div class="timeline-desc">Совместные фотографии</div>
-                    </div>
-                </div>
-                <div class="timeline-row">
-                    <div class="timeline-image" style="background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=200');"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-time">19:00</div>
-                        <h3 class="timeline-title">Церемония</h3>
-                        <div class="timeline-desc">Обмен кольцами</div>
-                    </div>
-                </div>
-                <div class="timeline-row reverse">
-                    <div class="timeline-image" style="background-image: url('https://images.unsplash.com/photo-1555244162-803834f70033?w=200');"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-time">20:00</div>
-                        <h3 class="timeline-title">Банкет</h3>
-                        <div class="timeline-desc">Ужин в стиле Ар-деко</div>
-                    </div>
-                </div>
-                <div class="timeline-row">
-                    <div class="timeline-image" style="background-image: url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=200');"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-time">22:00</div>
-                        <h3 class="timeline-title">Танцы</h3>
-                        <div class="timeline-desc">Первый танец, джаз</div>
-                    </div>
-                </div>
-                <div class="timeline-row reverse">
-                    <div class="timeline-image" style="background-image: url('https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=200');"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-time">23:00</div>
-                        <h3 class="timeline-title">Торт</h3>
-                        <div class="timeline-desc">Вынос свадебного торта</div>
-                    </div>
-                </div>
-            </div>
+            <div class="timeline-grid" id="timelineGrid"></div>
         </div>
     </section>
-    
-    <!-- ⭐⭐⭐ КАЛЕНДАРЬ С ЗОЛОТЫМ СЕРДЕЧКОМ ⭐⭐⭐ -->
-    <section class="calendar-section section">
+
+    <!-- КАЛЕНДАРЬ -->
+    <section class="calendar-section section" id="calendarSection">
         <div class="container">
-            <h2 class="section-title">Календарь</h2>
-            <div class="section-subtitle">DATE</div>
+            <h2 class="section-title" id="calendarTitle">Календарь</h2>
+            <div class="section-subtitle" id="calendarSubtitle">DATE</div>
             <div class="section-divider"></div>
             <div class="calendar-container">
                 <div class="calendar-inner">
-                    <div class="calendar-date">26</div>
-                    <div class="calendar-month">ИЮНЯ 2026</div>
-                    
+                    <div class="calendar-date" id="calDay">27</div>
+                    <div class="calendar-month" id="calMonthYear">ИЮНЯ 2027</div>
+
                     <div class="calendar-weekdays">
                         <div>Пн</div><div>Вт</div><div>Ср</div><div>Чт</div><div>Пт</div><div>Сб</div><div>Вс</div>
                     </div>
-                    
-                    <div class="calendar-days">
-                        <div class="calendar-day"></div><div class="calendar-day"></div><div class="calendar-day">1</div><div class="calendar-day">2</div><div class="calendar-day">3</div><div class="calendar-day">4</div><div class="calendar-day">5</div>
-                        <div class="calendar-day">6</div><div class="calendar-day">7</div><div class="calendar-day">8</div><div class="calendar-day">9</div><div class="calendar-day">10</div><div class="calendar-day">11</div><div class="calendar-day">12</div>
-                        <div class="calendar-day">13</div><div class="calendar-day">14</div><div class="calendar-day">15</div><div class="calendar-day">16</div><div class="calendar-day">17</div><div class="calendar-day">18</div><div class="calendar-day">19</div>
-                        <div class="calendar-day">20</div><div class="calendar-day">21</div><div class="calendar-day">22</div><div class="calendar-day">23</div><div class="calendar-day">24</div><div class="calendar-day">25</div>
-                        <div class="calendar-day highlight"><span>26</span></div>
-                        <div class="calendar-day">27</div><div class="calendar-day">28</div><div class="calendar-day">29</div><div class="calendar-day">30</div><div class="calendar-day"></div><div class="calendar-day"></div>
-                    </div>
-                    
-                    <div class="calendar-time-info">
+
+                    <div class="calendar-days" id="calDays"></div>
+
+                    <div class="calendar-time-info" id="calTimes">
                         <div><span>Сбор гостей</span> 18:00</div>
                         <div><span>Церемония</span> 19:00</div>
                     </div>
@@ -1106,74 +1045,63 @@
             </div>
         </div>
     </section>
-    
+
     <!-- ДРЕСС-КОД -->
-    <section class="dresscode-section section">
+    <section class="dresscode-section section" id="dresscodeSection">
         <div class="container">
-            <h2 class="section-title">Дресс-код</h2>
-            <div class="section-subtitle">DRESS CODE</div>
+            <h2 class="section-title" id="dresscodeTitle">Дресс-код</h2>
+            <div class="section-subtitle" id="dresscodeSubtitle">DRESS CODE</div>
             <div class="section-divider"></div>
-            <div class="dresscode-grid">
-                <div class="dresscode-card">
-                    <div class="dresscode-icon"><i class="fas fa-user-tie"></i></div>
-                    <h3>Мужчины</h3>
-                    <p>Классические костюмы<br>Черный, серый, темно-синий<br>Бабочка или галстук</p>
-                </div>
-                <div class="dresscode-card">
-                    <div class="dresscode-icon"><i class="fas fa-female"></i></div>
-                    <h3>Дамы</h3>
-                    <p>Вечерние платья<br>Длинные, элегантные<br>Золотые аксессуары</p>
-                </div>
-            </div>
+            <div class="dresscode-grid" id="dresscodeGrid"></div>
         </div>
     </section>
-    
+
     <!-- МЕСТО ПРОВЕДЕНИЯ -->
-    <section class="venue-section section">
+    <section class="venue-section section" id="venueSection">
         <div class="container">
-            <h2 class="section-title">Место проведения</h2>
-            <div class="section-subtitle">VENUE</div>
+            <h2 class="section-title" id="venueSectionTitle">Место проведения</h2>
+            <div class="section-subtitle" id="venueSubtitle">VENUE</div>
             <div class="section-divider"></div>
-            
+
             <div class="venue-card">
-                <div class="venue-name">ОТЕЛЬ «РОЯЛЬ»</div>
-                <div class="venue-address">г. Алматы, пр. Достык, 150</div>
-                <div class="venue-time">НАЧАЛО В 18:00</div>
+                <div class="venue-name" id="venueName">ОТЕЛЬ «РОЯЛЬ»</div>
+                <div class="venue-address" id="venueAddress">г. Алматы, пр. Достык, 150</div>
+                <div class="venue-time" id="venueTime">НАЧАЛО В 18:00</div>
             </div>
-            
-            <div class="map-container">
-                <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A8b8c8d8e8f8a8b8c8d8e8f8a8b8c8d8e8f8a8b&source=constructor"></iframe>
+
+            <div class="map-container" id="mapContainer">
+                <iframe id="mapIframe" src="" loading="lazy"></iframe>
             </div>
-            
+
             <div class="map-buttons">
-                <a href="https://yandex.ru/maps/?text=Алматы%20Достык%20150" target="_blank" class="map-btn"><i class="fas fa-map"></i> Яндекс Карты</a>
-                <a href="https://www.google.com/maps/search/?api=1&query=Достык+150+Алматы" target="_blank" class="map-btn"><i class="fab fa-google"></i> Google Maps</a>
-                <a href="https://2gis.kz/almaty/search/Достык%20150" target="_blank" class="map-btn"><i class="fas fa-location-dot"></i> 2GIS</a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="map-btn" id="btnYandex"><i class="fas fa-map"></i> Яндекс Карты</a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="map-btn" id="btnGoogle"><i class="fab fa-google"></i> Google Maps</a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="map-btn" id="btn2gis"><i class="fas fa-location-dot"></i> 2GIS</a>
             </div>
         </div>
     </section>
-    
+
     <!-- ФОРМА -->
-    <section class="form-section section">
+    <section class="form-section section" id="rsvpSection">
         <div class="container">
-            <h2 class="section-title">Подтвердите участие</h2>
-            <div class="section-subtitle">RSVP</div>
+            <h2 class="section-title" id="rsvpTitle">Подтвердите участие</h2>
+            <div class="section-subtitle" id="rsvpSubtitle">RSVP</div>
             <div class="section-divider"></div>
-            
+
             <div class="form-container">
                 <form id="rsvpForm">
                     <div class="form-group">
-                        <label>Ваше имя и фамилия *</label>
+                        <label for="name">Ваше имя и фамилия *</label>
                         <input type="text" id="name" required placeholder="Иванов Иван">
                     </div>
-                    
+
                     <div class="form-group">
-                        <label>Номер телефона *</label>
+                        <label for="phone">Номер телефона *</label>
                         <input type="tel" id="phone" required placeholder="+7 (777) 123-45-67">
                     </div>
-                    
+
                     <div class="form-group">
-                        <label>Количество гостей *</label>
+                        <label for="guests">Количество гостей *</label>
                         <select id="guests" required>
                             <option value="" disabled selected>— Выберите —</option>
                             <option value="1">1 гость</option>
@@ -1182,172 +1110,566 @@
                             <option value="4">4 и более</option>
                         </select>
                     </div>
-                    
+
                     <div class="form-group">
                         <label>Особые пожелания</label>
                         <div class="checkbox-group">
                             <label class="checkbox-label">
-                                <input type="checkbox" id="diet1" value="veg"> Вегетарианское
+                                <input type="checkbox" id="diet1" value="Вегетарианское"> Вегетарианское
                             </label>
                             <label class="checkbox-label">
-                                <input type="checkbox" id="diet2" value="allergy"> Аллергия
+                                <input type="checkbox" id="diet2" value="Аллергия"> Аллергия
                             </label>
                             <label class="checkbox-label">
-                                <input type="checkbox" id="diet3" value="halal"> Халяльное
+                                <input type="checkbox" id="diet3" value="Халяльное"> Халяльное
                             </label>
                         </div>
                     </div>
-                    
+
                     <div class="form-group">
-                        <label>Пожелания</label>
+                        <label for="message">Пожелания</label>
                         <textarea id="message" rows="3" placeholder="Напишите свои пожелания..."></textarea>
                     </div>
-                    
+
                     <button type="submit" class="submit-btn">ОТПРАВИТЬ</button>
                 </form>
-                
+
                 <div id="formResponse" style="margin-top: 20px; text-align: center;"></div>
             </div>
         </div>
     </section>
-    
+
     <!-- КОНТАКТЫ -->
-    <section class="contact-section section">
+    <section class="contact-section section" id="contactSection">
         <div class="container">
-            <h2 class="section-title">Свяжитесь с нами</h2>
-            <div class="section-subtitle">CONTACT</div>
+            <h2 class="section-title" id="contactTitle">Свяжитесь с нами</h2>
+            <div class="section-subtitle" id="contactSubtitle">CONTACT</div>
             <div class="section-divider"></div>
-            
-            <div class="contact-grid">
-                <div class="contact-card">
-                    <h3>Айбек</h3>
-                    <div class="contact-role">ЖЕНИХ</div>
-                    <div class="contact-phone">+7 (777) 111-22-33</div>
-                    <a href="https://wa.me/77771112233" target="_blank" class="contact-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
-                </div>
-                
-                <div class="contact-card">
-                    <h3>Айгерим</h3>
-                    <div class="contact-role">НЕВЕСТА</div>
-                    <div class="contact-phone">+7 (777) 444-55-66</div>
-                    <a href="https://wa.me/77774445566" target="_blank" class="contact-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
-                </div>
-            </div>
-            
-            <div class="contact-organizer">
-                <p style="font-size: 1.1rem; margin-bottom: 10px;">Организатор — Айгуль</p>
-                <a href="https://wa.me/77771234567" target="_blank" class="organizer-wa"><i class="fab fa-whatsapp"></i> +7 (777) 123-45-67</a>
+
+            <div class="contact-grid" id="contactGrid"></div>
+
+            <div class="contact-organizer" id="organizerBlock" style="display: none;">
+                <p style="font-size: 1.1rem; margin-bottom: 10px;" id="organizerLabel"></p>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="organizer-wa" id="organizerWa"><i class="fab fa-whatsapp"></i> <span id="organizerPhone"></span></a>
             </div>
         </div>
     </section>
-    
+
     <!-- ФУТЕР -->
     <footer>
-        <div class="footer-names">АЙБЕК ✦ АЙГЕРИМ</div>
-        <div class="footer-date">26 июня 2026 • Алматы</div>
-        <div class="footer-quote">Элегантность вне времени</div>
+        <div class="footer-names" id="footerNames">АЙБЕК ✦ АЙГЕРИМ</div>
+        <div class="footer-date" id="footerDate">27 июня 2027 • Алматы</div>
+        <div class="footer-quote" id="footerQuote">Элегантность вне времени</div>
     </footer>
-    
-    <!-- ⭐ НОВАЯ МУЗЫКА ⭐ -->
-    <div class="music-player">
-        <button class="music-btn" id="musicToggle">
+
+    <!-- МУЗЫКА -->
+    <div class="music-player" id="musicPlayer">
+        <button class="music-btn" id="musicToggle" type="button">
             <i class="fas fa-music"></i>
         </button>
-        <audio id="bgMusic" loop preload="auto">
-            <source src="https://assets.mixkit.co/music/672/672.mp3" type="audio/mpeg">
+        <audio id="bgMusic" loop preload="none">
+            <source id="musicSource" src="" type="audio/mpeg">
         </audio>
     </div>
-    
+
     <script>
-        function updateTimer() {
-            const wedding = new Date('2026-06-26T18:00:00').getTime();
-            const now = new Date().getTime();
-            const diff = wedding - now;
-            document.getElementById('days').textContent = Math.floor(diff/(1000*60*60*24)).toString().padStart(2,'0');
-            document.getElementById('hours').textContent = Math.floor((diff%(1000*60*60*24))/(1000*60*60)).toString().padStart(2,'0');
-            document.getElementById('minutes').textContent = Math.floor((diff%(1000*60*60))/(1000*60)).toString().padStart(2,'0');
-            document.getElementById('seconds').textContent = Math.floor((diff%(1000*60))/1000).toString().padStart(2,'0');
+        const EVENT_CONFIG = {
+            googleScriptUrl: "https://script.google.com/macros/s/AKfycbzyFoVaZBl6rigDBjfYiSHzwuQvmm2EyvzU1R2jFo_ni92seM0vd_E3gWc24qAKwgck/exec",
+            sheetId: "1yfsq5a9k5w5HhbQJ420YNjqfiEJgyPv4KvukPEUJYNA",
+            sheetName: "RSVP",
+            weddingLabel: "Ар-деко свадьба 27.06.2027",
+
+            hero: {
+                pre: "ART DECO WEDDING",
+                namesHtml: '<span>АЙБЕК</span><span class="hero-and">&</span><span>АЙГЕРИМ</span>',
+                dateText: "27 июня 2027",
+                locationText: "ОТЕЛЬ «РОЯЛЬ» • 18:00"
+            },
+
+            eventDateIso: "2027-06-27T18:00:00",
+
+            calendar: {
+                title: "Календарь",
+                subtitle: "DATE",
+                gatherLabel: "Сбор гостей",
+                gatherTime: "18:00",
+                ceremonyLabel: "Церемония",
+                ceremonyTime: "19:00"
+            },
+
+            gallery: {
+                title: "Наши моменты",
+                subtitle: "GALLERY",
+                items: [
+                    "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=500",
+                    "https://images.unsplash.com/photo-1519741497674-611481863552?w=500",
+                    "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=500",
+                    "https://images.unsplash.com/photo-1522673607200-164d1b3ce470?w=500"
+                ]
+            },
+
+            timeline: {
+                title: "Программа дня",
+                subtitle: "SCHEDULE",
+                items: [
+                    {
+                        time: "18:00",
+                        title: "Сбор гостей",
+                        desc: "Приветственный фуршет, шампанское",
+                        image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=200"
+                    },
+                    {
+                        time: "18:30",
+                        title: "Фотосессия",
+                        desc: "Совместные фотографии",
+                        image: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=200"
+                    },
+                    {
+                        time: "19:00",
+                        title: "Церемония",
+                        desc: "Обмен кольцами",
+                        image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=200"
+                    },
+                    {
+                        time: "20:00",
+                        title: "Банкет",
+                        desc: "Ужин в стиле Ар-деко",
+                        image: "https://images.unsplash.com/photo-1555244162-803834f70033?w=200"
+                    },
+                    {
+                        time: "22:00",
+                        title: "Танцы",
+                        desc: "Первый танец, джаз",
+                        image: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=200"
+                    },
+                    {
+                        time: "23:00",
+                        title: "Торт",
+                        desc: "Вынос свадебного торта",
+                        image: "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=200"
+                    }
+                ]
+            },
+
+            dresscode: {
+                title: "Дресс-код",
+                subtitle: "DRESS CODE",
+                items: [
+                    {
+                        icon: "fas fa-user-tie",
+                        heading: "Мужчины",
+                        textHtml: "Классические костюмы<br>Черный, серый, темно-синий<br>Бабочка или галстук"
+                    },
+                    {
+                        icon: "fas fa-female",
+                        heading: "Дамы",
+                        textHtml: "Вечерние платья<br>Длинные, элегантные<br>Золотые аксессуары"
+                    }
+                ]
+            },
+
+            venue: {
+                title: "Место проведения",
+                subtitle: "VENUE",
+                name: "ОТЕЛЬ «РОЯЛЬ»",
+                address: "г. Алматы, пр. Достык, 150",
+                timeText: "НАЧАЛО В 18:00",
+                mapEmbedUrl: "https://yandex.ru/map-widget/v1/?um=constructor%3A8b8c8d8e8f8a8b8c8d8e8f8a8b8c8d8e8f8a8b&source=constructor",
+                links: {
+                    yandex: "https://yandex.ru/maps/?text=Алматы%20Достык%20150",
+                    google: "https://www.google.com/maps/search/?api=1&query=Достык+150+Алматы",
+                    twoGis: "https://2gis.kz/almaty/search/Достык%20150"
+                }
+            },
+
+            contacts: {
+                title: "Свяжитесь с нами",
+                subtitle: "CONTACT",
+                people: [
+                    {
+                        name: "Айбек",
+                        role: "ЖЕНИХ",
+                        phoneDisplay: "+7 (777) 111-22-33",
+                        waPhone: "77771112233"
+                    },
+                    {
+                        name: "Айгерим",
+                        role: "НЕВЕСТА",
+                        phoneDisplay: "+7 (777) 444-55-66",
+                        waPhone: "77774445566"
+                    }
+                ],
+                organizer: {
+                    enabled: true,
+                    label: "Организатор — Айгуль",
+                    phoneDisplay: "+7 (777) 123-45-67",
+                    waPhone: "77771234567"
+                }
+            },
+
+            footer: {
+                names: "АЙБЕК ✦ АЙГЕРИМ",
+                dateAndCity: "27 июня 2027 • Алматы",
+                quote: "Элегантность вне времени"
+            },
+
+            music: {
+                enabled: true,
+                url: "https://assets.mixkit.co/music/672/672.mp3",
+                fadeStep: 0.05,
+                fadeIntervalMs: 100
+            }
+        };
+
+        function setText(id, val) {
+            const el = document.getElementById(id);
+            if (el && val !== undefined) el.textContent = val;
         }
+
+        function setHtml(id, val) {
+            const el = document.getElementById(id);
+            if (el && val !== undefined) el.innerHTML = val;
+        }
+
+        (function applyConfig() {
+            const { hero, gallery, timeline, calendar, dresscode, venue, contacts, footer, music } = EVENT_CONFIG;
+
+            setText("heroPre", hero?.pre);
+            setHtml("heroNames", hero?.namesHtml);
+            setText("heroDate", hero?.dateText);
+
+            const heroLocSpan = document.querySelector("#heroLocation span");
+            if (heroLocSpan && hero?.locationText) {
+                heroLocSpan.textContent = hero.locationText;
+            }
+
+            // Галерея
+            const gallerySection = document.getElementById("gallerySection");
+            const galleryGrid = document.getElementById("galleryGrid");
+            if (gallerySection && galleryGrid) {
+                const items = gallery?.items || [];
+                if (!items.length) {
+                    gallerySection.style.display = "none";
+                } else {
+                    gallerySection.style.display = "";
+                    setText("galleryTitle", gallery.title);
+                    setText("gallerySubtitle", gallery.subtitle);
+                    galleryGrid.innerHTML = items
+                        .map(url => `<div class="gallery-item" style="background-image: url('${url}');"></div>`)
+                        .join("");
+                }
+            }
+
+            // Программа дня
+            const timelineSection = document.getElementById("timelineSection");
+            const timelineGrid = document.getElementById("timelineGrid");
+            if (timelineSection && timelineGrid) {
+                const items = timeline?.items || [];
+                if (!items.length) {
+                    timelineSection.style.display = "none";
+                } else {
+                    timelineSection.style.display = "";
+                    setText("timelineTitle", timeline.title);
+                    setText("timelineSubtitle", timeline.subtitle);
+                    timelineGrid.innerHTML = items.map((item, idx) => {
+                        const reverseClass = idx % 2 === 1 ? " reverse" : "";
+                        return `
+                            <div class="timeline-row${reverseClass}">
+                                <div class="timeline-image" style="background-image: url('${item.image || ""}');"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-time">${item.time || ""}</div>
+                                    <h3 class="timeline-title">${item.title || ""}</h3>
+                                    <div class="timeline-desc">${item.desc || ""}</div>
+                                </div>
+                            </div>
+                        `;
+                    }).join("");
+                }
+            }
+
+            // Дресс-код
+            const dresscodeSection = document.getElementById("dresscodeSection");
+            const dresscodeGrid = document.getElementById("dresscodeGrid");
+            if (dresscodeSection && dresscodeGrid) {
+                const items = dresscode?.items || [];
+                if (!items.length) {
+                    dresscodeSection.style.display = "none";
+                } else {
+                    dresscodeSection.style.display = "";
+                    setText("dresscodeTitle", dresscode.title);
+                    setText("dresscodeSubtitle", dresscode.subtitle);
+                    dresscodeGrid.innerHTML = items.map(item => `
+                        <div class="dresscode-card">
+                            <div class="dresscode-icon"><i class="${item.icon || "fas fa-user"}"></i></div>
+                            <h3>${item.heading || ""}</h3>
+                            <p>${item.textHtml || ""}</p>
+                        </div>
+                    `).join("");
+                }
+            }
+
+            // Локация и карты
+            if (venue) {
+                setText("venueSectionTitle", venue.title);
+                setText("venueSubtitle", venue.subtitle);
+                setText("venueName", venue.name);
+                setText("venueAddress", venue.address);
+                setText("venueTime", venue.timeText);
+
+                const mapContainer = document.getElementById("mapContainer");
+                const mapIframe = document.getElementById("mapIframe");
+                if (mapContainer && mapIframe) {
+                    if (venue.mapEmbedUrl) {
+                        mapIframe.src = venue.mapEmbedUrl;
+                        mapContainer.style.display = "";
+                    } else {
+                        mapContainer.style.display = "none";
+                    }
+                }
+
+                const btnYandex = document.getElementById("btnYandex");
+                const btnGoogle = document.getElementById("btnGoogle");
+                const btn2gis = document.getElementById("btn2gis");
+                if (btnYandex && venue.links?.yandex) btnYandex.href = venue.links.yandex;
+                if (btnGoogle && venue.links?.google) btnGoogle.href = venue.links.google;
+                if (btn2gis && venue.links?.twoGis) btn2gis.href = venue.links.twoGis;
+            }
+
+            // Контакты
+            const contactGrid = document.getElementById("contactGrid");
+            if (contacts && contactGrid) {
+                setText("contactTitle", contacts.title);
+                setText("contactSubtitle", contacts.subtitle);
+                contactGrid.innerHTML = (contacts.people || []).map(person => `
+                    <div class="contact-card">
+                        <h3>${person.name || ""}</h3>
+                        <div class="contact-role">${person.role || ""}</div>
+                        <div class="contact-phone">${person.phoneDisplay || ""}</div>
+                        <a href="https://wa.me/${person.waPhone || ""}" target="_blank" rel="noopener noreferrer" class="contact-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    </div>
+                `).join("");
+
+                const orgBlock = document.getElementById("organizerBlock");
+                if (orgBlock) {
+                    if (contacts.organizer?.enabled && contacts.organizer?.waPhone) {
+                        orgBlock.style.display = "";
+                        setText("organizerLabel", contacts.organizer.label);
+                        setText("organizerPhone", contacts.organizer.phoneDisplay);
+                        const orgWa = document.getElementById("organizerWa");
+                        if (orgWa) orgWa.href = `https://wa.me/${contacts.organizer.waPhone}`;
+                    } else {
+                        orgBlock.style.display = "none";
+                    }
+                }
+            }
+
+            // Футер
+            if (footer) {
+                setText("footerNames", footer.names);
+                setText("footerDate", footer.dateAndCity);
+                setText("footerQuote", footer.quote);
+            }
+
+            // Музыка
+            const musicPlayer = document.getElementById("musicPlayer");
+            const musicSource = document.getElementById("musicSource");
+            const bgMusicEl = document.getElementById("bgMusic");
+            if (musicPlayer && bgMusicEl) {
+                if (!music?.enabled || !music?.url) {
+                    musicPlayer.style.display = "none";
+                } else if (musicSource) {
+                    musicSource.src = music.url;
+                    bgMusicEl.load();
+                }
+            }
+
+            // Заголовки календаря
+            if (calendar) {
+                setText("calendarTitle", calendar.title);
+                setText("calendarSubtitle", calendar.subtitle);
+            }
+        })();
+
+        // Календарь
+        (function renderCalendar() {
+            const d = new Date(EVENT_CONFIG.eventDateIso);
+            if (Number.isNaN(d.getTime())) return;
+
+            const months = [
+                "ЯНВАРЯ", "ФЕВРАЛЯ", "МАРТА", "АПРЕЛЯ", "МАЯ", "ИЮНЯ",
+                "ИЮЛЯ", "АВГУСТА", "СЕНТЯБРЯ", "ОКТЯБРЯ", "НОЯБРЯ", "ДЕКАБРЯ"
+            ];
+            const dayNum = d.getDate();
+            const monthIdx = d.getMonth();
+            const year = d.getFullYear();
+
+            setText("calDay", String(dayNum));
+            setText("calMonthYear", `${months[monthIdx]} ${year}`);
+
+            const calTimes = document.getElementById("calTimes");
+            if (calTimes && EVENT_CONFIG.calendar) {
+                calTimes.innerHTML =
+                    `<div><span>${EVENT_CONFIG.calendar.gatherLabel}</span> ${EVENT_CONFIG.calendar.gatherTime}</div>` +
+                    `<div><span>${EVENT_CONFIG.calendar.ceremonyLabel}</span> ${EVENT_CONFIG.calendar.ceremonyTime}</div>`;
+            }
+
+            const calDays = document.getElementById("calDays");
+            if (!calDays) return;
+
+            const firstDay = new Date(year, monthIdx, 1).getDay();
+            const offset = firstDay === 0 ? 6 : firstDay - 1;
+            const daysInMonth = new Date(year, monthIdx + 1, 0).getDate();
+
+            let html = "";
+            for (let i = 0; i < offset; i++) {
+                html += '<div class="calendar-day"></div>';
+            }
+            for (let i = 1; i <= daysInMonth; i++) {
+                html += i === dayNum
+                    ? `<div class="calendar-day highlight"><span>${i}</span></div>`
+                    : `<div class="calendar-day">${i}</div>`;
+            }
+            calDays.innerHTML = html;
+        })();
+
+        // Таймер
+        function updateTimer() {
+            const wedding = new Date(EVENT_CONFIG.eventDateIso).getTime();
+            const now = Date.now();
+            const diff = wedding - now;
+
+            const daysEl = document.getElementById("days");
+            const hoursEl = document.getElementById("hours");
+            const minutesEl = document.getElementById("minutes");
+            const secondsEl = document.getElementById("seconds");
+            if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+            if (Number.isNaN(wedding) || diff <= 0) {
+                daysEl.textContent = "00";
+                hoursEl.textContent = "00";
+                minutesEl.textContent = "00";
+                secondsEl.textContent = "00";
+                return;
+            }
+
+            daysEl.textContent = Math.floor(diff / (1000 * 60 * 60 * 24)).toString().padStart(2, "0");
+            hoursEl.textContent = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)).toString().padStart(2, "0");
+            minutesEl.textContent = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60)).toString().padStart(2, "0");
+            secondsEl.textContent = Math.floor((diff % (1000 * 60)) / 1000).toString().padStart(2, "0");
+        }
+
         updateTimer();
         setInterval(updateTimer, 1000);
-        
-        // МУЗЫКА С ПЛАВНЫМ НАРАСТАНИЕМ
+
+        // Музыка с плавным нарастанием (только по нажатию на кнопку)
         let isPlaying = false;
-        const music = document.getElementById('bgMusic');
-        const btn = document.getElementById('musicToggle');
-        
-        music.volume = 0;
-        
-        function fadeIn() {
-            let volume = 0;
-            const interval = setInterval(() => {
-                if (volume < 1) {
-                    volume += 0.05;
-                    music.volume = volume;
-                } else {
-                    clearInterval(interval);
-                }
-            }, 100);
+        let fadeTimer = null;
+        const music = document.getElementById("bgMusic");
+        const btn = document.getElementById("musicToggle");
+
+        function stopFade() {
+            if (fadeTimer) {
+                clearInterval(fadeTimer);
+                fadeTimer = null;
+            }
         }
-        
-        btn.addEventListener('click', () => {
-            if (isPlaying) {
-                music.pause();
-                btn.innerHTML = '<i class="fas fa-music"></i>';
-            } else {
-                music.play();
-                fadeIn();
-                btn.innerHTML = '<i class="fas fa-pause"></i>';
-            }
-            isPlaying = !isPlaying;
-        });
-        
-        window.addEventListener('load', () => {
-            music.play().then(() => {
-                isPlaying = true;
-                btn.innerHTML = '<i class="fas fa-pause"></i>';
-                fadeIn();
-            }).catch(() => {});
-        });
-        
-        // ФОРМА
-        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/ВАША_ССЫЛКА/exec';
-        
-        document.getElementById('rsvpForm').addEventListener('submit', async function(e) {
-            e.preventDefault();
-            const submitBtn = this.querySelector('.submit-btn');
-            submitBtn.innerHTML = 'Отправка...';
-            submitBtn.disabled = true;
-            
-            const diet = [];
-            if (document.getElementById('diet1').checked) diet.push('Вегетарианское');
-            if (document.getElementById('diet2').checked) diet.push('Аллергия');
-            if (document.getElementById('diet3').checked) diet.push('Халяльное');
-            
-            const formData = {
-                name: document.getElementById('name').value,
-                phone: document.getElementById('phone').value,
-                guests: document.getElementById('guests').value,
-                diet: diet.join(', '),
-                message: document.getElementById('message').value,
-                wedding: 'Ар-деко свадьба 26.06.2026'
-            };
-            
-            try {
-                await fetch(GOOGLE_SCRIPT_URL, {
-                    method: 'POST',
-                    mode: 'no-cors',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(formData)
-                });
-                document.getElementById('formResponse').innerHTML = '<div style="color: #b5975b;">Спасибо! Ждем вас ✨</div>';
-                this.reset();
-            } catch (error) {
-                document.getElementById('formResponse').innerHTML = '<div style="color: #b85c38;">Ошибка. Позвоните нам.</div>';
-            }
-            submitBtn.innerHTML = 'ОТПРАВИТЬ';
-            submitBtn.disabled = false;
-        });
+
+        function fadeIn() {
+            stopFade();
+            if (!music) return;
+            let volume = 0;
+            music.volume = 0;
+            const step = EVENT_CONFIG.music?.fadeStep || 0.05;
+            const intervalMs = EVENT_CONFIG.music?.fadeIntervalMs || 100;
+
+            fadeTimer = setInterval(() => {
+                if (!music || music.paused) {
+                    stopFade();
+                    return;
+                }
+                volume = Math.min(1, Number((volume + step).toFixed(2)));
+                music.volume = volume;
+                if (volume >= 1) {
+                    stopFade();
+                }
+            }, intervalMs);
+        }
+
+        if (music && btn) {
+            btn.addEventListener("click", () => {
+                if (isPlaying) {
+                    stopFade();
+                    music.pause();
+                    btn.innerHTML = '<i class="fas fa-music"></i>';
+                    isPlaying = false;
+                } else {
+                    music.play().then(() => {
+                        btn.innerHTML = '<i class="fas fa-pause"></i>';
+                        isPlaying = true;
+                        fadeIn();
+                    }).catch(() => {
+                        btn.innerHTML = '<i class="fas fa-music"></i>';
+                        isPlaying = false;
+                    });
+                }
+            });
+        }
+
+        // Форма RSVP
+        const rsvpForm = document.getElementById("rsvpForm");
+        if (rsvpForm) {
+            rsvpForm.addEventListener("submit", async function (e) {
+                e.preventDefault();
+
+                const submitBtn = this.querySelector(".submit-btn");
+                const originalText = submitBtn ? submitBtn.innerHTML : "ОТПРАВИТЬ";
+                const respBox = document.getElementById("formResponse");
+
+                const diet = [];
+                if (document.getElementById("diet1")?.checked) diet.push("Вегетарианское");
+                if (document.getElementById("diet2")?.checked) diet.push("Аллергия");
+                if (document.getElementById("diet3")?.checked) diet.push("Халяльное");
+
+                const formData = {
+                    sheetId: EVENT_CONFIG.sheetId,
+                    sheetName: EVENT_CONFIG.sheetName || "RSVP",
+                    name: document.getElementById("name")?.value.trim() || "",
+                    phone: document.getElementById("phone")?.value.trim() || "",
+                    guests: document.getElementById("guests")?.value || "",
+                    diet: diet.join(", "),
+                    message: document.getElementById("message")?.value.trim() || "",
+                    wedding: EVENT_CONFIG.weddingLabel
+                };
+
+                if (submitBtn) {
+                    submitBtn.innerHTML = "Отправка...";
+                    submitBtn.disabled = true;
+                }
+
+                try {
+                    await fetch(EVENT_CONFIG.googleScriptUrl, {
+                        method: "POST",
+                        mode: "no-cors",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify(formData)
+                    });
+
+                    if (respBox) {
+                        respBox.innerHTML = '<div style="color: #b5975b;">Спасибо! Ждем вас ✨</div>';
+                    }
+                    this.reset();
+                } catch (error) {
+                    if (respBox) {
+                        respBox.innerHTML = '<div style="color: #b85c38;">Ошибка. Позвоните нам.</div>';
+                    }
+                } finally {
+                    if (submitBtn) {
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                    }
+                }
+            });
+        }
     </script>
 </body>
 </html>
